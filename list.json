@@ -1,11 +1,14 @@
 {
   "version": 1,
   "photos": [
-    {
-      "id": "halftone-columns",
-      "name": "Columns",
-      "light": true,
-      "credit": ""
-    }
+    { "id": "halftone-columns", "name": "Columns", "light": true, "credit": "" },
+    { "id": "athena", "name": "Athena", "light": true, "credit": "" },
+    { "id": "amphora", "name": "Amphora", "light": false, "credit": "" },
+    { "id": "sounion", "name": "Sounion", "light": true, "credit": "" },
+    { "id": "nike", "name": "Nike", "light": true, "credit": "" },
+    { "id": "kylix", "name": "Kylix", "light": true, "credit": "" },
+    { "id": "ruins", "name": "Ruins", "light": true, "credit": "" },
+    { "id": "zeus", "name": "Zeus", "light": true, "credit": "" },
+    { "id": "caryatids", "name": "Caryatids", "light": false, "credit": "" }
   ]
 }
